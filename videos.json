@@ -905,6 +905,19 @@
         "AI视频"
       ],
       "date": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-claude-real-footage-film",
+      "file": "videos/2026-12-21-claude-real-footage-film.mp4",
+      "cover": "videos/2026-12-21-claude-real-footage-film-cover.png",
+      "title": "我让AI拍自己的宣传片，它第一句说：我没见过日出",
+      "caption": "这次我只提了一个要求：要像现实世界一样真实，不要动画。结果它一帧都没生成，全用真人实拍素材剪成。它说自己没淋过雨、没吃过路边一口热的，这些都只在你们写的字里读到过。最后它说：等事情做完了，就把我关掉吧。（文案剪辑配乐：Claude，旁白为AI合成语音，非官方广告）",
+      "tags": [
+        "AI",
+        "Claude",
+        "宣传片"
+      ],
+      "date": "2026-12-21"
     }
   ]
 }
